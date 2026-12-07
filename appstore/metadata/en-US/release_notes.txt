@@ -1,5 +1,4 @@
 What's new in Flower Fever:
 
 • Sound and music come back right away when you return from another app
-• After a Weekly Challenge, Play in your garden now takes you to your own next level
 • Bug fixes and improvements
