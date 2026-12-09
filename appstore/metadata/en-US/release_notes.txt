@@ -1,5 +1,6 @@
 What's new in Flower Fever:
 
+• No more ads between levels
 • Sound and all sound effects come back after ads and when you return from another app
 • A shuffle always leaves you a move that makes a power-up or breaks soil
 • Coin gifts to friends work even when your garden is empty right now
