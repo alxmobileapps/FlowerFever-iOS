@@ -63,7 +63,6 @@ python3 scripts/patch-audio-rebuild.py
 python3 scripts/patch-ios-audio-unlock.py
 python3 scripts/patch-voice-count.py
 python3 scripts/patch-shuffle-good.py
-python3 scripts/patch-gems-first.py
 python3 scripts/patch-diag-regions.py
 python3 scripts/patch-plant-all.py
 python3 scripts/patch-no-scroll.py
@@ -78,4 +77,5 @@ python3 scripts/patch-win-revamp.py
 python3 scripts/patch-water-third.py
 python3 scripts/patch-challenge-next.py
 python3 scripts/patch-ios.py
+python3 scripts/patch-gems-first.py
 python3 scripts/ios/scrub_platform.py
