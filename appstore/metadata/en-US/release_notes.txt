@@ -1,5 +1,5 @@
 What's new in Flower Fever:
 
-• Sound comes back when you return from another app: just tap the screen once
+• Sound and all sound effects come back after ads and when you return from another app
 • Coin gifts to friends work even when your garden is empty right now
 • Bug fixes and improvements

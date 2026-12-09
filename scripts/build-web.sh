@@ -61,6 +61,7 @@ python3 scripts/patch-friends-scroll.py
 python3 scripts/patch-audio-resume.py
 python3 scripts/patch-audio-rebuild.py
 python3 scripts/patch-ios-audio-unlock.py
+python3 scripts/patch-voice-count.py
 python3 scripts/patch-diag-regions.py
 python3 scripts/patch-plant-all.py
 python3 scripts/patch-no-scroll.py
