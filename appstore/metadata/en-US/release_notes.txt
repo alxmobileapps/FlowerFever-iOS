@@ -1,4 +1,5 @@
 What's new in Flower Fever:
 
+• Sound comes back when you return from another app: just tap the screen once
 • Coin gifts to friends work even when your garden is empty right now
 • Bug fixes and improvements
