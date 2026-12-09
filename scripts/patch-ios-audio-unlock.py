@@ -26,5 +26,6 @@ document.addEventListener("visibilitychange", () => { if (!document.hidden) audi
 addEventListener("pageshow", () => { audioDirty = true; });
 setTimeout(() => { try { const App = window.Capacitor && Capacitor.Plugins && Capacitor.Plugins.App; if (App && App.addListener) App.addListener("appStateChange", s => { if (s.isActive) audioDirty = true; }); } catch (e) {} }, 0);
 setInterval(audioWatch, 3000);
+window.ffAudioBack = () => { if (!soundOn || document.hidden) return; audioRebuild(); audioWatch(); audioDirty = true; };   // called by the app (MainViewController) after it takes the speaker back
 """
 path.write_text(src.replace(anchor, code + anchor, 1)); print("iPhone: first tap after coming back gives the sound back")

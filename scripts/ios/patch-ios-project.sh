@@ -170,6 +170,7 @@ cat > ios/App/App/MainViewController.swift <<'SWIFT'
 import UIKit
 import WebKit
 import Capacitor
+import AVFoundation
 
 class MainViewController: CAPBridgeViewController {
     override func capacitorDidLoad() {
@@ -177,6 +178,26 @@ class MainViewController: CAPBridgeViewController {
         let js = "window.FF_TESTFLIGHT = \(testFlight ? "true" : "false");"
         webView?.configuration.userContentController.addUserScript(
             WKUserScript(source: js, injectionTime: .atDocumentStart, forMainFrameOnly: true))
+        // Sound: take the speaker back whenever the app comes back or iOS ends an interruption (call, alarm, Siri,
+        // another app's sound). Game sound mixes with the person's own music and follows the silent switch.
+        activateAudio()
+        let nc = NotificationCenter.default
+        nc.addObserver(self, selector: #selector(appBecameActive), name: UIApplication.didBecomeActiveNotification, object: nil)
+        nc.addObserver(self, selector: #selector(audioInterrupted(_:)), name: AVAudioSession.interruptionNotification, object: nil)
+    }
+    private func activateAudio() {
+        let s = AVAudioSession.sharedInstance()
+        try? s.setCategory(.ambient, mode: .default, options: [.mixWithOthers])
+        try? s.setActive(true)
+    }
+    @objc private func appBecameActive() {
+        activateAudio()
+        webView?.evaluateJavaScript("window.ffAudioBack && window.ffAudioBack()", completionHandler: nil)
+    }
+    @objc private func audioInterrupted(_ n: Notification) {
+        guard let raw = n.userInfo?[AVAudioSessionInterruptionTypeKey] as? UInt,
+              AVAudioSession.InterruptionType(rawValue: raw) == .ended else { return }
+        appBecameActive()
     }
 }
 SWIFT
