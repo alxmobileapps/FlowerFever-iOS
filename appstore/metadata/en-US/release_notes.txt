@@ -1,6 +1,6 @@
 What's new in Flower Fever:
 
-• No more ads between levels
-• Sound and all sound effects come back after ads and when you return from another app
-• A shuffle always leaves you a move that makes a power-up or breaks soil
+• See your friends on the level map, and who is playing now
+• Meet other players near your level: visit their gardens and add them as friends
+• Choose your name after Level 10
 • Bug fixes and improvements
