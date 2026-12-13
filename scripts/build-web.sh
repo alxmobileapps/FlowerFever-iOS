@@ -78,4 +78,5 @@ python3 scripts/patch-water-third.py
 python3 scripts/patch-challenge-next.py
 python3 scripts/patch-ios.py
 python3 scripts/patch-gems-first.py
+python3 scripts/patch-players.py
 python3 scripts/ios/scrub_platform.py
