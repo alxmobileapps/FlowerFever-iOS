@@ -1,0 +1,146 @@
+[14:41:47]: [33mGet started using a Gemfile for fastlane https://docs.fastlane.tools/getting-started/ios/setup/#use-a-gemfile[0m
+[14:41:47]: fastlane 2.243.0 (Ruby 3.3.14, gem)
+[14:41:47]: [33mWARNING: Support for your Ruby version (3.3.14) is going away. fastlane will soon require Ruby 3.4.0 or newer.[0m
+[14:41:47]: Sending anonymous analytics information
+[14:41:47]: Learn more at https://docs.fastlane.tools/#metrics
+[14:41:47]: No personal or sensitive data is sent.
+[14:41:47]: You can disable this by adding `opt_out_usage` at the top of your Fastfile
+[14:41:47]: [32mSuccessfully loaded '/home/runner/work/FlowerFever-iOS/FlowerFever-iOS/fastlane/Deliverfile' 📄[0m
+[14:41:47]: [33mNo values defined in './fastlane/Deliverfile'[0m
+[14:41:47]: Creating authorization token for App Store Connect API
+
++-----------------------------------------------------------------------------+
+|                           [32mdeliver 2.243.0 Summary[0m                           |
++--------------------------------------+--------------------------------------+
+| api_key_path                         | /home/runner/work/_temp/api_key.json |
+| app_identifier                       | com.alxmobileapps.flowerfever        |
+| app_version                          | 1.0.10                               |
+| platform                             | ios                                  |
+| metadata_path                        | appstore/metadata                    |
+| screenshots_path                     | appstore/screenshots                 |
+| skip_binary_upload                   | true                                 |
+| overwrite_screenshots                | true                                 |
+| submit_for_review                    | false                                |
+| automatic_release                    | true                                 |
+| run_precheck_before_submit           | false                                |
+| force                                | true                                 |
+| edit_live                            | false                                |
+| use_live_version                     | false                                |
+| overwrite_creative_assets            | false                                |
+| preview_frame_time_code              | 00:00:05:00                          |
+| overwrite_preview_videos             | false                                |
+| skip_screenshots                     | false                                |
+| skip_metadata                        | false                                |
+| skip_app_version_update              | false                                |
+| screenshot_processing_timeout        | 3600                                 |
+| sync_screenshots                     | false                                |
+| verify_only                          | false                                |
+| reject_if_possible                   | false                                |
+| version_check_wait_retry_limit       | 7                                    |
+| phased_release                       | false                                |
+| reset_ratings                        | false                                |
+| precheck_default_rule_level          | warn                                 |
+| ignore_language_directory_validation | false                                |
+| precheck_include_in_app_purchases    | true                                 |
++--------------------------------------+--------------------------------------+
+
+[14:41:48]: Making sure the latest version on App Store Connect matches '1.0.10'...
+[14:41:48]: [32m'1.0.10' is the latest version on App Store Connect[0m
+[14:41:48]: Loading 'appstore/metadata/en-US/description.txt'...
+[14:41:48]: Loading 'appstore/metadata/en-US/keywords.txt'...
+[14:41:48]: Loading 'appstore/metadata/en-US/release_notes.txt'...
+[14:41:48]: Loading 'appstore/metadata/en-US/support_url.txt'...
+[14:41:48]: Loading 'appstore/metadata/en-US/marketing_url.txt'...
+[14:41:48]: Loading 'appstore/metadata/en-US/promotional_text.txt'...
+[14:41:48]: Loading 'appstore/metadata/en-US/name.txt'...
+[14:41:48]: Loading 'appstore/metadata/en-US/subtitle.txt'...
+[14:41:48]: Loading 'appstore/metadata/en-US/privacy_url.txt'...
+[14:41:48]: Loading 'appstore/metadata/copyright.txt'...
+[14:41:48]: Loading 'appstore/metadata/primary_category.txt'...
+[14:41:48]: Loading 'appstore/metadata/primary_first_sub_category.txt'...
+[14:41:48]: Loading 'appstore/metadata/primary_second_sub_category.txt'...
+[14:41:48]: Loading 'appstore/metadata/review_information/first_name.txt'...
+[14:41:48]: Loading 'appstore/metadata/review_information/last_name.txt'...
+[14:41:48]: Loading 'appstore/metadata/review_information/phone_number.txt'...
+[14:41:48]: Loading 'appstore/metadata/review_information/email_address.txt'...
+[14:41:48]: Loading 'appstore/metadata/review_information/notes.txt'...
+[14:41:50]: No changes to localized App Info detected. Skipping upload.
+[14:41:51]: [33mWill begin uploading metadata for '1.0.10' on App Store Connect[0m
+[14:41:51]: Uploading metadata to App Store Connect for version
+[14:41:55]: Uploading metadata to App Store Connect for localized version 'en-US'
+[14:41:58]: Uploading app review information to App Store Connect
+[14:42:00]: [33mWill begin uploading snapshots for '1.0.10' on App Store Connect[0m
+[14:42:00]: Starting with the upload of screenshots...
+[14:42:01]: Deleted 'en-US APP_IPHONE_67' -  (0.5691307660000007 secs)
+[14:42:03]: Deleted 'en-US APP_IPAD_PRO_3GEN_129' -  (2.1257284850000104 secs)
+[14:42:03]: [33mNumber of screenshots not deleted: 0[0m
+[14:42:03]: Successfully deleted all screenshots
+Waiting for screenshots to appear before uploading. This is unlikely to be recovered unless it's 503 error. error="Server error got 500"
+[14:42:06]: Uploaded 'appstore/screenshots/en-US/1_board_match.png'... (1.995447050999985 secs)
+[14:42:06]: Uploaded 'appstore/screenshots/en-US/ipad_4_home.png'... (2.0944303380000093 secs)
+[14:42:06]: Uploaded 'appstore/screenshots/en-US/3_garden.png'... (2.1183524879999993 secs)
+[14:42:06]: Uploaded 'appstore/screenshots/en-US/ipad_1_match.png'... (2.144679910000008 secs)
+[14:42:06]: Uploaded 'appstore/screenshots/en-US/4_levels.png'... (2.1948135610000037 secs)
+[14:42:06]: Uploaded 'appstore/screenshots/en-US/5_friends.png'... (2.239346705999992 secs)
+[14:42:06]: Uploaded 'appstore/screenshots/en-US/ipad_2_powerups.png'... (2.2456193919999947 secs)
+[14:42:06]: Uploaded 'appstore/screenshots/en-US/2_board_powerups.png'... (2.284949210999997 secs)
+[14:42:07]: Uploaded 'appstore/screenshots/en-US/6_home.png'... (2.4041768970000135 secs)
+Waiting for screenshots to appear before uploading. This is unlikely to be recovered unless it's 503 error. error="Server error got 500"
+Waiting for screenshots to appear before uploading. This is unlikely to be recovered unless it's 503 error. error="Server error got 500"
+Waiting for screenshots to appear before uploading. This is unlikely to be recovered unless it's 503 error. error="Server error got 500"
+Waiting for screenshots to appear before uploading. This is unlikely to be recovered unless it's 503 error. error="Server error got 500"
+Waiting for screenshots to appear before uploading. This is unlikely to be recovered unless it's 503 error. error="Server error got 500"
+Waiting for screenshots to appear before uploading. This is unlikely to be recovered unless it's 503 error. error="Server error got 500"
+Waiting for screenshots to appear before uploading. This is unlikely to be recovered unless it's 503 error. error="Server error got 500"
+Waiting for screenshots to appear before uploading. This is unlikely to be recovered unless it's 503 error. error="Server error got 500"
+Waiting for screenshots to appear before uploading. This is unlikely to be recovered unless it's 503 error. error="Server error got 500"
+Waiting for screenshots to appear before uploading. This is unlikely to be recovered unless it's 503 error. error="Server error got 500"
+Waiting for screenshots to appear before uploading. This is unlikely to be recovered unless it's 503 error. error="Server error got 500"
+Waiting for screenshots to appear before uploading. This is unlikely to be recovered unless it's 503 error. error="Server error got 500"
+Waiting for screenshots to appear before uploading. This is unlikely to be recovered unless it's 503 error. error="Server error got 500"
+Waiting for screenshots to appear before uploading. This is unlikely to be recovered unless it's 503 error. error="Server error got 500"
+Waiting for screenshots to appear before uploading. This is unlikely to be recovered unless it's 503 error. error="Server error got 500"
+Waiting for screenshots to appear before uploading. This is unlikely to be recovered unless it's 503 error. error="Server error got 500"
+Waiting for screenshots to appear before uploading. This is unlikely to be recovered unless it's 503 error. error="Server error got 500"
+Waiting for screenshots to appear before uploading. This is unlikely to be recovered unless it's 503 error. error="Server error got 500"
+Waiting for screenshots to appear before uploading. This is unlikely to be recovered unless it's 503 error. error="Server error got 500"
+Waiting for screenshots to appear before uploading. This is unlikely to be recovered unless it's 503 error. error="Server error got 500"
+Waiting for screenshots to appear before uploading. This is unlikely to be recovered unless it's 503 error. error="Server error got 500"
+Waiting for screenshots to appear before uploading. This is unlikely to be recovered unless it's 503 error. error="Server error got 500"
+Waiting for screenshots to appear before uploading. This is unlikely to be recovered unless it's 503 error. error="Server error got 500"
+Waiting for screenshots to appear before uploading. This is unlikely to be recovered unless it's 503 error. error="Server error got 500"
+Waiting for screenshots to appear before uploading. This is unlikely to be recovered unless it's 503 error. error="Server error got 500"
+Waiting for screenshots to appear before uploading. This is unlikely to be recovered unless it's 503 error. error="Server error got 500"
+Waiting for screenshots to appear before uploading. This is unlikely to be recovered unless it's 503 error. error="Server error got 500"
+Waiting for screenshots to appear before uploading. This is unlikely to be recovered unless it's 503 error. error="Server error got 500"
+Waiting for screenshots to appear before uploading. This is unlikely to be recovered unless it's 503 error. error="Server error got 500"
+Waiting for screenshots to appear before uploading. This is unlikely to be recovered unless it's 503 error. error="Server error got 500"
+Waiting for screenshots to appear before uploading. This is unlikely to be recovered unless it's 503 error. error="Server error got 500"
+Waiting for screenshots to appear before uploading. This is unlikely to be recovered unless it's 503 error. error="Server error got 500"
+Waiting for screenshots to appear before uploading. This is unlikely to be recovered unless it's 503 error. error="Server error got 500"
+Waiting for screenshots to appear before uploading. This is unlikely to be recovered unless it's 503 error. error="Server error got 500"
+Waiting for screenshots to appear before uploading. This is unlikely to be recovered unless it's 503 error. error="Server error got 500"
+Waiting for screenshots to appear before uploading. This is unlikely to be recovered unless it's 503 error. error="Server error got 500"
+Waiting for screenshots to appear before uploading. This is unlikely to be recovered unless it's 503 error. error="Server error got 500"
+Waiting for screenshots to appear before uploading. This is unlikely to be recovered unless it's 503 error. error="Server error got 500"
+Waiting for screenshots to appear before uploading. This is unlikely to be recovered unless it's 503 error. error="Server error got 500"
+[15:02:22]: [31mServer error got 500[0m
+[15:02:22]: Waiting for all the screenshots to finish being processed...
+[15:02:24]: [31mappstore/screenshots/en-US/ipad_3_garden.png is missing on App Store Connect.[0m
+[15:02:24]: [31mFailed to upload all screenshots... Tries remaining: 4[0m
+[15:02:25]: Previous uploaded. Skipping 'appstore/screenshots/en-US/1_board_match.png'...
+[15:02:25]: Previous uploaded. Skipping 'appstore/screenshots/en-US/2_board_powerups.png'...
+[15:02:25]: Previous uploaded. Skipping 'appstore/screenshots/en-US/3_garden.png'...
+[15:02:25]: Previous uploaded. Skipping 'appstore/screenshots/en-US/4_levels.png'...
+[15:02:25]: Previous uploaded. Skipping 'appstore/screenshots/en-US/5_friends.png'...
+[15:02:25]: Previous uploaded. Skipping 'appstore/screenshots/en-US/6_home.png'...
+[15:02:25]: Previous uploaded. Skipping 'appstore/screenshots/en-US/ipad_1_match.png'...
+[15:02:25]: Previous uploaded. Skipping 'appstore/screenshots/en-US/ipad_2_powerups.png'...
+[15:02:25]: Previous uploaded. Skipping 'appstore/screenshots/en-US/ipad_4_home.png'...
+[15:02:29]: Uploaded 'appstore/screenshots/en-US/ipad_3_garden.png'... (4.241222907000065 secs)
+[15:02:29]: Waiting for all the screenshots to finish being processed...
+[15:02:36]: Successfully uploaded all screenshots
+[15:02:36]: Successfully uploaded all screenshots
+[15:02:36]: Sorting screenshots uploaded...
+[15:02:39]: [32mSuccessfully uploaded screenshots to App Store Connect[0m
+[15:02:39]: [33mWARNING: Support for your Ruby version (3.3.14) is going away. fastlane will soon require Ruby 3.4.0 or newer.[0m
