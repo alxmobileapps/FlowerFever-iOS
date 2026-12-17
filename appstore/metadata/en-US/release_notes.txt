@@ -1,6 +1,4 @@
 What's new in Flower Fever:
 
-• See your friends on the level map, and who is playing now
-• Meet other players near your level: visit their gardens and add them as friends
-• Choose your name after Level 10
+• Friends and players load faster and more reliably
 • Bug fixes and improvements
