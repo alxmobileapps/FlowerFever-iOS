@@ -1,6 +1,5 @@
 What's new in Flower Fever:
 
-• 1,000 new levels: Levels 1001 to 2000 take you into 20 night gardens
-• Watch out for hungry frogs that eat your bees
-• Break the glowing mushroom for 3 surprise power-ups
-• New night music
+• See the Top 3 players of every level on the map, and visit their gardens
+• A bonus Rainbow flower to help you on Level 89
+• Bug fixes and improvements

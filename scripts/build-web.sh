@@ -80,5 +80,6 @@ python3 scripts/patch-ios.py
 python3 scripts/patch-gems-first.py
 python3 scripts/patch-players.py
 python3 scripts/patch-fewer-reads.py
+python3 scripts/patch-level-top.py
 python3 scripts/patch-night-levels.py
 python3 scripts/ios/scrub_platform.py
