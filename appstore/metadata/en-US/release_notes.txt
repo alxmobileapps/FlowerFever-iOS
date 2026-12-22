@@ -1,5 +1,7 @@
 What's new in Flower Fever:
 
+• A new animated logo when you open the game
+• After a win, watch your stars land on the map and walk to the next level
 • See the Top 3 players of every level on the map, and visit their gardens
 • A bonus Rainbow flower to help you on Level 89
-• Bug fixes and improvements
+• A brighter, easier home screen
