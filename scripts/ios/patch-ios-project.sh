@@ -171,11 +171,14 @@ import UIKit
 import WebKit
 import Capacitor
 import AVFoundation
+import Security
 
 class MainViewController: CAPBridgeViewController {
     override func capacitorDidLoad() {
         let testFlight = Bundle.main.appStoreReceiptURL?.lastPathComponent == "sandboxReceipt"
-        let js = "window.FF_TESTFLIGHT = \(testFlight ? "true" : "false");"
+        // Invites count once per phone: a random id kept in this phone's Keychain (stays after the app is deleted and
+        // installed again, never leaves this phone; the game only sends a one-way hash of it).
+        let js = "window.FF_TESTFLIGHT = \(testFlight ? "true" : "false"); window.FF_DEVICE = \"\(Self.deviceId())\";"
         webView?.configuration.userContentController.addUserScript(
             WKUserScript(source: js, injectionTime: .atDocumentStart, forMainFrameOnly: true))
         // Sound: take the speaker back whenever the app comes back or iOS ends an interruption (call, alarm, Siri,
@@ -184,6 +187,19 @@ class MainViewController: CAPBridgeViewController {
         let nc = NotificationCenter.default
         nc.addObserver(self, selector: #selector(appBecameActive), name: UIApplication.didBecomeActiveNotification, object: nil)
         nc.addObserver(self, selector: #selector(audioInterrupted(_:)), name: AVAudioSession.interruptionNotification, object: nil)
+    }
+    private static func deviceId() -> String {
+        let q: [String: Any] = [kSecClass as String: kSecClassGenericPassword, kSecAttrService as String: "ff-device",
+                                kSecAttrAccount as String: "id", kSecReturnData as String: true]
+        var out: AnyObject?
+        if SecItemCopyMatching(q as CFDictionary, &out) == errSecSuccess, let d = out as? Data,
+           let s = String(data: d, encoding: .utf8), !s.isEmpty { return s }
+        let id = UUID().uuidString
+        let add: [String: Any] = [kSecClass as String: kSecClassGenericPassword, kSecAttrService as String: "ff-device",
+                                  kSecAttrAccount as String: "id", kSecValueData as String: Data(id.utf8),
+                                  kSecAttrAccessible as String: kSecAttrAccessibleAfterFirstUnlockThisDeviceOnly]
+        SecItemAdd(add as CFDictionary, nil)
+        return id
     }
     private func activateAudio() {
         let s = AVAudioSession.sharedInstance()
