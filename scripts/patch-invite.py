@@ -37,9 +37,13 @@ async function inviteSet(code) {
 async function inviteReport() {
   const S = SOC(); if (!S || !save.refBy || save.refDone || !save.pid || save.unlocked <= INVITE_LEVEL) return;
   const dev = await inviteDeviceKey(); if (!dev) return;
+  const denied = e => /permission/i.test(String(e && (e.code || e.message || e)));
+  // the phone record may already be ours from an earlier try that lost its connection before the invite was written:
+  // a refusal here is not the end — the invite write decides (the rules accept it only if the record is ours)
   try { await S.set("devices/" + dev, { by: save.refBy, p: save.pid, at: Date.now() }); }
-  catch (e) { if (/permission/i.test(String(e && (e.code || e.message || e)))) { save.refDone = 1; persist(); } return; }
-  try { await S.set(`profiles/${save.refBy}/invites/${save.pid}`, { from: save.pid, name: String(save.nick || "").slice(0, 16), dev, at: Date.now() }); save.refDone = 1; persist(); } catch (e) {}
+  catch (e) { if (!denied(e)) return; }
+  try { await S.set(`profiles/${save.refBy}/invites/${save.pid}`, { from: save.pid, name: String(save.nick || "").slice(0, 16), dev, at: Date.now() }); save.refDone = 1; persist(); }
+  catch (e) { if (denied(e)) { save.refDone = 1; persist(); } }
 }
 async function socClaimInvites() {
   const S = SOC(); if (!S || !save.pid) return;
