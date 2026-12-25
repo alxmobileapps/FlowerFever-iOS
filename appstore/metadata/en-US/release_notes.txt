@@ -1,7 +1,4 @@
 What's new in Flower Fever:
 
-• After a win, watch your stars land on the map and walk to the next level
-• See the Top 3 players of every level before you play, and visit their gardens
-• A living garden: butterflies by day, fireflies by night
-• A bonus Rainbow flower to help you on Level 89
-• A brighter, easier home screen
+• Invite your friends! New players can enter the Player ID of the friend who invited them in Profile.
+• When your invited friend reaches Level 5, you get 10 free diamonds.
