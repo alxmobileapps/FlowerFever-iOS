@@ -86,4 +86,5 @@ python3 scripts/patch-polish.py
 python3 scripts/patch-alive.py
 python3 scripts/patch-rock-fill.py
 python3 scripts/patch-invite.py
+python3 scripts/patch-scoring.py
 python3 scripts/ios/scrub_platform.py
