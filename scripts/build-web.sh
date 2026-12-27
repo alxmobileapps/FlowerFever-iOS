@@ -88,4 +88,5 @@ python3 scripts/patch-rock-fill.py
 python3 scripts/patch-invite.py
 python3 scripts/patch-scoring.py
 python3 scripts/patch-namefit.py
+python3 scripts/patch-leaderboard.py
 python3 scripts/ios/scrub_platform.py
