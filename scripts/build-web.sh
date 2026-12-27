@@ -93,4 +93,5 @@ python3 scripts/patch-wincard.py
 python3 scripts/patch-invitepromo.py
 python3 scripts/patch-valentine.py
 python3 scripts/patch-innerhole.py
+python3 scripts/patch-training.py
 python3 scripts/ios/scrub_platform.py
