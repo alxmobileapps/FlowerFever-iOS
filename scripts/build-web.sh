@@ -90,4 +90,5 @@ python3 scripts/patch-scoring.py
 python3 scripts/patch-namefit.py
 python3 scripts/patch-leaderboard.py
 python3 scripts/patch-wincard.py
+python3 scripts/patch-invitepromo.py
 python3 scripts/ios/scrub_platform.py
