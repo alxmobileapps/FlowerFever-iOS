@@ -1,9 +1,6 @@
 What's new in Flower Fever:
 
-• New players learn every power-up in a guided Level 1.
-• Leaderboard: see who has the most gold, silver and bronze levels, and visit their gardens.
-• Bigger rewards: combine power-ups for double or triple points, and earn bonus points for Unbelievable moves and round titles.
-• A ribbon on your win when you make a level's Top 3, and shiny new stars on the map.
-• Invite friends every 25 levels and get 10 free diamonds for each friend who reaches Level 5.
-• A free Valentine bouquet in February, with a free message.
-• Smoother boards and many small fixes.
+• Signing in on a new device now brings back your whole game: levels, diamonds, garden and Player ID.
+• Signing out keeps your progress safe in your account and removes it from this device, so another account can't take it over.
+• Your best scores from earlier levels now count for the level Top 3 and the Leaderboard.
+• Small fixes.
