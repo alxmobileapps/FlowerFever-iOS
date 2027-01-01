@@ -1,6 +1,7 @@
 What's new in Flower Fever:
 
-• Signing in on a new device now brings back your whole game: levels, diamonds, garden and Player ID.
-• Signing out keeps your progress safe in your account and removes it from this device, so another account can't take it over.
-• Your best scores from earlier levels now count for the level Top 3 and the Leaderboard.
-• Small fixes.
+• Every garden animal now helps: faster growing, more coins, more Garden XP, or flowers that stay fresh longer.
+• Pick your flowers within 12 hours of blooming, or they wilt. Some animals give you extra time.
+• Keep planting! Animals leave a garden where nothing new is planted for a week, but they come back if you plant again soon.
+• Reminders when your flowers are ready and before they wilt.
+• Leaderboard: every player from Level 100 up.

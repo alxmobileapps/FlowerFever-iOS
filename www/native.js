@@ -388,6 +388,8 @@
       async list(ref) { await needUid(); const r = await FS.getCollection({ reference: ref }); return cleanAll(((r && r.snapshots) || []).filter(s => s.data).map(s => ({ id: s.id, data: s.data }))); },
       // the players who played most recently (newest first), for "playing now" and the level map
       async recent(n) { await needUid(); const r = await FS.getCollection({ reference: 'profiles', queryConstraints: [{ type: 'orderBy', fieldPath: 'at', directionStr: 'desc' }, { type: 'limit', limit: n }] }); return cleanAll(((r && r.snapshots) || []).filter(s => s.data).map(s => ({ id: s.id, data: s.data }))); },
+      // public profiles at or above a Max Level (the Leaderboard: Level 100 and up)
+      async fromLv(lv, n) { await needUid(); const r = await FS.getCollection({ reference: 'profiles', queryConstraints: [{ type: 'where', fieldPath: 'lv', opStr: '>=', value: lv }, { type: 'limit', limit: n || 500 }] }); return cleanAll(((r && r.snapshots) || []).filter(s => s.data).map(s => ({ id: s.id, data: s.data }))); },
       // live updates: calls cb(count) whenever the collection changes (first call right away); returns a function that stops it
       async watch(ref, cb) {
         await needUid();
