@@ -5,3 +5,4 @@ What's new in Flower Fever:
 • Keep planting! Animals leave a garden where nothing new is planted for a week, but they come back if you plant again soon.
 • Reminders when your flowers are ready and before they wilt.
 • Leaderboard: every player from Level 100 up.
+• Lifelines: Free swap now just moves a Rainbow flower, and Instant power-up only costs diamonds when a flower becomes a power-up.
