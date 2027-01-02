@@ -1,0 +1,46 @@
+RESULT: ALL OK
+
+OK    cancel: review submission 2c15f056-07fa-4f90-a00c-a4bcbc14b84f canceled
+OK    cancel: version 1.0.17 is editable again (DEVELOPER_REJECTED)
+
+RESULT: ALL OK
+
+OK    Found app Flower Fever: Match 3 (6835387214)
+OK    Version string: 1.0.17 -> 1.0.18
+OK    Content rights (no third-party content)
+OK    Age rating questionnaire: set 26 answers; still unanswered (do in web): gracRatingClassificationNumber
+OK    Price: Free: already Free
+OK    Availability: all countries except mainland China: already set (left unchanged)
+OK    In-app purchase com.alxmobileapps.flowerfever.starter30: exists, review note, screenshot already there
+OK    In-app purchase com.alxmobileapps.flowerfever.gems10: exists, review note, screenshot already there
+OK    In-app purchase com.alxmobileapps.flowerfever.gems25: exists, review note, screenshot already there
+OK    In-app purchase com.alxmobileapps.flowerfever.gems60: exists, review note, screenshot already there
+OK    In-app purchase com.alxmobileapps.flowerfever.gems170: exists, review note, screenshot already there
+OK    In-app purchase com.alxmobileapps.flowerfever.gems400: exists, review note, screenshot already there
+OK    In-app purchase com.alxmobileapps.flowerfever.noads100: exists, review note, screenshot already there
+
+== fastlane deliver
+OK    fastlane deliver
+RESULT: ALL OK
+
+OK    App preview en-US/IPHONE_67: already there
+
+RESULT: ALL OK
+
+OK    Attach build: build 106 attached to version 1.0.18
+
+RESULT: ALL OK
+
+INFO  version 1.0.18 with build 106
+OK    review notes (2194 chars)
+INFO  com.alxmobileapps.flowerfever.starter30: APPROVED (not submitted again)
+INFO  com.alxmobileapps.flowerfever.gems10: APPROVED (not submitted again)
+INFO  com.alxmobileapps.flowerfever.gems25: APPROVED (not submitted again)
+INFO  com.alxmobileapps.flowerfever.gems60: APPROVED (not submitted again)
+INFO  com.alxmobileapps.flowerfever.gems170: APPROVED (not submitted again)
+INFO  com.alxmobileapps.flowerfever.gems400: APPROVED (not submitted again)
+INFO  com.alxmobileapps.flowerfever.noads100: APPROVED (not submitted again)
+OK    review submission created 44af9ce6-4dee-4da0-9588-39e623c21465
+OK    app version added to the submission
+OK    SUBMITTED for App Review: state=WAITING_FOR_REVIEW
+
