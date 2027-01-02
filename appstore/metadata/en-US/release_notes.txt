@@ -1,8 +1,7 @@
 What's new in Flower Fever:
 
-• Every garden animal now helps: faster growing, more coins, more Garden XP, or flowers that stay fresh longer.
-• Pick your flowers within 12 hours of blooming, or they wilt. Some animals give you extra time.
-• Keep planting! Animals leave a garden where nothing new is planted for a week, but they come back if you plant again soon.
-• Reminders when your flowers are ready and before they wilt.
-• Leaderboard: every player from Level 100 up.
-• Lifelines: Free swap now just moves a Rainbow flower, and Instant power-up only costs diamonds when a flower becomes a power-up.
+• 140 new bouquets in 12 new albums: family, friends, love, holidays, get well and more.
+• Find a bouquet: type who it is for, or tap a person and an occasion.
+• Every bouquet card now tells you what the bouquet means.
+• A gift for every album you finish.
+• Level 611 now starts with a Rainbow flower, and some level goals are easier to read.
